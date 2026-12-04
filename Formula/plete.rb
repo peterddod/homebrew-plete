@@ -4,29 +4,29 @@
 class Plete < Formula
   desc "Global git repo index and worktree manager"
   homepage "https://github.com/peterddod/plete"
-  version "0.20.0"
+  version "0.21.0"
   license "MIT"
   head "https://github.com/peterddod/plete.git", branch: "main"
 
   on_macos do
     on_arm do
-      url "https://github.com/peterddod/plete/releases/download/v0.20.0/plete-v0.20.0-aarch64-apple-darwin.tar.gz"
-      sha256 "89bb3e8fb16292a155269e52e86a84112a31ff7ea9e1828e8c2de32d8a77867b"
+      url "https://github.com/peterddod/plete/releases/download/v0.21.0/plete-v0.21.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b3c9204295f11589b1fac0bc29eeb01155bdf1c357f430396c231bbd782b3898"
     end
     on_intel do
-      url "https://github.com/peterddod/plete/releases/download/v0.20.0/plete-v0.20.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1d95cb160bcee86d9b7929e3c81126dc9d2d67f613c21cacef375e5048dab3b8"
+      url "https://github.com/peterddod/plete/releases/download/v0.21.0/plete-v0.21.0-x86_64-apple-darwin.tar.gz"
+      sha256 "cd57dbbd952a710b216b14f33669313b4fd6017bf77662170c685a322b6e7ca3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/peterddod/plete/releases/download/v0.20.0/plete-v0.20.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8f67ded50a6ee2168d6b5ae3cc63dbdc3c2320d65cc0d87acd1e0f99c816a20c"
+      url "https://github.com/peterddod/plete/releases/download/v0.21.0/plete-v0.21.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bb382ea15506025b97164fcdebeba96984cadd59653fc8309d9c4401802e90ef"
     end
     on_intel do
-      url "https://github.com/peterddod/plete/releases/download/v0.20.0/plete-v0.20.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "93420c12eb7db7f19231103fdd4780af4bcbee159626520548a8801723e142cd"
+      url "https://github.com/peterddod/plete/releases/download/v0.21.0/plete-v0.21.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5b7ac8f3c2b3b507803d2b17a63ddeeb06eed87781e26c5e9da664ce0c14475c"
     end
   end
 
